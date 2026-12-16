@@ -1,0 +1,14 @@
+{
+  "entities": [
+    "product_A",
+    "product_B",
+    "brand_X",
+    "category_Y"
+  ],
+  "triples": [
+    ["product_A", "manufactured_by", "brand_X"],
+    ["product_B", "manufactured_by", "brand_X"],
+    ["product_A", "belongs_to", "category_Y"],
+    ["product_B", "belongs_to", "category_Y"]
+  ]
+}
