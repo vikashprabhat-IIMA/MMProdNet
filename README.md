@@ -20,6 +20,7 @@
 - [Methods and components](#methods-and-components)
 - [Repository structure](#repository-structure)
 - [Quick start](#quick-start)
+- [Hands-on toy example](#hands-on-toy-example)
 - [Data format](#data-format)
 - [Baseline scaffold](#baseline-scaffold)
 - [Research status](#research-status)
@@ -141,13 +142,25 @@ pip install -e .
 python -m mmprodnet.baseline --input examples/toy_kg.json
 ```
 
-### 5. Run tests
+### 5. Run the hands-on Product A / Product B sample
+
+```bash
+python examples/run_toy_sample.py
+```
+
+The step-by-step walkthrough is available in [docs/quickstart_sample.md](docs/quickstart_sample.md).
+
+### 6. Run tests
 
 ```bash
 pytest
 ```
 
 The starter baseline is intentionally small and uses a toy graph. It is provided to demonstrate data validation and a simple relation-aware embedding/scoring workflow; it is not the claimed MMProdNet thesis model.
+
+## Hands-on toy example
+
+The repository includes a tiny synthetic example with two products, one shared brand, and one shared category. It demonstrates how product facts are represented as typed knowledge-graph triples, converted to integer IDs, and passed to the illustrative PyTorch scoring baseline. See the [hands-on walkthrough](docs/quickstart_sample.md) and [sample runner](examples/run_toy_sample.py).
 
 ## Data format
 
@@ -165,7 +178,7 @@ Example:
 }
 ```
 
-See [examples/toy_kg.json](examples/toy_kg.json) and [data/README.md](data/README.md).
+See [examples/toy_kg.json](examples/toy_kg.json), [examples/run_toy_sample.py](examples/run_toy_sample.py), and [data/README.md](data/README.md).
 
 ## Baseline scaffold
 
