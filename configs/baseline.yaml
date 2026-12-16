@@ -1,0 +1,12 @@
+seed: 42
+model:
+  embedding_dim: 64
+  margin: 1.0
+training:
+  epochs: 20
+  learning_rate: 0.001
+data:
+  input: examples/toy_kg.json
+notes:
+  - "Illustrative translational baseline only."
+  - "Not the original ModGated-RotatE or IRGNN research implementation."
